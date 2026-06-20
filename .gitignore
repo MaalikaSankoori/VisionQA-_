@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+screenshots/
+
+models/
+datasets/
+
+checkpoints/
+
+*.pth
+*.bin
+*.pt
