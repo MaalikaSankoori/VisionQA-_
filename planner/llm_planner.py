@@ -1,37 +1,15 @@
-import json
+from planner.plan_templates import (
+    LOGIN_PLAN
+)
+
 
 def generate_plan(task):
 
-    if "login" in task.lower():
+    task = task.lower()
 
-        return {
-            "url":
-            "https://practicetestautomation.com/practice-test-login/",
-
-            "actions":[
-
-                {
-                    "action":"fill",
-                    "locator":"#username",
-                    "value":"student"
-                },
-
-                {
-                    "action":"fill",
-                    "locator":"#password",
-                    "value":"Password123"
-                },
-
-                {
-                    "action":"click",
-                    "locator":"#submit"
-                }
-            ],
-
-            "expected_result":
-            "User successfully logs in"
-        }
+    if "login" in task:
+        return LOGIN_PLAN
 
     raise Exception(
-        "Planner cannot understand task"
+        f"Planner cannot understand task: {task}"
     )
