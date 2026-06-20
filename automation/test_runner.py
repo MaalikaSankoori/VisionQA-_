@@ -3,7 +3,9 @@ import json
 from playwright.sync_api import sync_playwright
 
 from automation.action_executor import execute_action
-from validation.validator import validate_login
+from validation.validator import (
+    validate_result
+)
 
 
 def run_test_plan(plan):
@@ -31,10 +33,7 @@ def run_test_plan(plan):
                 index
             )
 
-        validation_result = (
-            validate_login(page)
-        )
-
+        validation_result = (validate_result(page,"login"))
         browser.close()
 
         return validation_result

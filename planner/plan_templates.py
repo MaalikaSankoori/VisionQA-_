@@ -18,3 +18,18 @@ LOGIN_PLAN = {
     ],
     "expected_result": "User successfully logs in"
 }
+
+SEARCH_PLAN = {
+    "url": "https://www.google.com",
+
+    "actions": [
+        {
+            "action": "fill",
+            "locator": "textarea[name='q']",
+            "value": "VisionQA"
+        }
+    ],
+
+    "expected_result":
+    "Search results are displayed"
+}
