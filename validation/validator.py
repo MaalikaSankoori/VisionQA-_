@@ -33,7 +33,7 @@ def validate_result(
 
             page.wait_for_selector(
                 selector,
-                timeout=3000
+                timeout=5000
             )
 
         except Exception:

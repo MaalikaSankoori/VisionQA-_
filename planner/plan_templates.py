@@ -20,13 +20,21 @@ LOGIN_PLAN = {
 }
 
 SEARCH_PLAN = {
-    "url": "https://www.google.com",
+
+    "url": "https://duckduckgo.com",
 
     "actions": [
+
         {
             "action": "fill",
             "locator": "textarea[name='q']",
             "value": "VisionQA"
+        },
+
+        {
+            "action": "press",
+            "locator": "textarea[name='q']",
+            "key": "Enter"
         }
     ],
 

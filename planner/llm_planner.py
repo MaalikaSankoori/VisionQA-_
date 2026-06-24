@@ -10,6 +10,10 @@ from planner.plan_generator import (
     generate_plan_from_intent
 )
 
+from planner.task_parser import (
+    parse_task
+)
+
 
 def generate_plan(task):
 
@@ -23,13 +27,18 @@ def generate_plan(task):
             f"Planner cannot understand task: {task}"
         )
 
+    parameters = parse_task(
+        task
+    )
+
     config = TASK_REGISTRY[
         intent
     ]
 
     plan = (
         generate_plan_from_intent(
-            intent
+            intent,
+            parameters
         )
     )
 
@@ -39,6 +48,9 @@ def generate_plan(task):
 
         "plan":
             plan,
+
+        "parameters":
+            parameters,
 
         "validation_rule":
             config["validation_rule"]

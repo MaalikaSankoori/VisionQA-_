@@ -1,5 +1,6 @@
 from planner.plan_templates import (
-    LOGIN_PLAN
+    LOGIN_PLAN,
+    SEARCH_PLAN
 )
 
 TASK_REGISTRY = {
@@ -16,5 +17,19 @@ TASK_REGISTRY = {
 
         "validation_rule":
         "login"
+    },
+
+    "search": {
+
+        "keywords": [
+            "search",
+            "find",
+            "look up"
+        ],
+
+        "plan": SEARCH_PLAN,
+
+        "validation_rule":
+        "search"
     }
 }

@@ -11,5 +11,16 @@ VALIDATION_RULES = {
 
             ".wp-block-button"
         ]
+    },
+
+    "search": {
+
+        "expected_url_contains":
+        "search",
+
+        "required_elements": [
+
+            "#search"
+        ]
     }
 }
