@@ -58,10 +58,6 @@ class DatasetPreprocessor:
         return str(image_path)
 
     def create_training_record(self, sample, image_name):
-        """
-        Convert one raw dataset sample into one clean
-        training record.
-        """
 
         bbox = self.extract_bbox(sample["pos_candidates"][0])
 
@@ -92,28 +88,16 @@ class DatasetPreprocessor:
         return record
 
     def save_json(self, records, filename):
-        """
-        Save processed records as JSON.
-        """
-
+        
         json_path = self.output_dir / filename
 
         with open(json_path, "w", encoding="utf-8") as f:
             json.dump(records, f, indent=4)
 
         print(f"Saved {filename} to {json_path}")
+        
 
     def process_dataset(self, dataset, max_samples=None):
-        """
-        Process the entire dataset.
-
-        Parameters
-        ----------
-        dataset : HuggingFace Dataset
-        max_samples : int or None
-            Number of samples to process.
-            None means process the entire dataset.
-        """
 
         records = []
 
