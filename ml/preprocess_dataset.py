@@ -59,7 +59,15 @@ class DatasetPreprocessor:
 
     def create_training_record(self, sample, image_name):
 
-        bbox = self.extract_bbox(sample["pos_candidates"][0])
+        if len(sample["pos_candidates"]) == 0:
+            return None
+
+        bbox = self.extract_bbox(
+            sample["pos_candidates"][0]
+        )
+
+        if bbox is None:
+            return None
 
         operation = json.loads(sample["operation"])["op"]
 
@@ -101,24 +109,25 @@ class DatasetPreprocessor:
 
         records = []
 
-    if max_samples is None:
-        max_samples = len(dataset)
+        if max_samples is None:
+            max_samples = len(dataset)
 
-    for index, sample in enumerate(dataset):
+        for index, sample in enumerate(dataset):
 
-        if index >= max_samples:
-            break
+            if index >= max_samples:
+                break
 
-        record = self.process_sample(
-            sample,
-            image_index=index + 1
-        )
+            record = self.process_sample(
+                sample,
+                image_index=index + 1
+            )
 
-        records.append(record)
+            if record is not None:
+                records.append(record)
 
-        if (index + 1) % 50 == 0:
-            print(f"Processed {index+1} samples")
+            if (index + 1) % 50 == 0:
+                print(f"Processed {index + 1} samples")
 
-    self.save_json(records, "train.json")
+        self.save_json(records, "train.json")
 
-    return records
+        return records

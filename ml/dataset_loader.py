@@ -1,12 +1,33 @@
-from datasets import load_dataset
+import json
+from pathlib import Path
+
+from PIL import Image  # type: ignore[import]
+from torch.utils.data import Dataset  # type: ignore[import]
 
 
-def load_multimodal_mind2web():
-    """
-    Load the Multimodal-Mind2Web dataset.
+class Mind2WebDataset(Dataset):
 
-    Returns:
-        DatasetDict
-    """
-    dataset = load_dataset("osunlp/Multimodal-Mind2Web")
-    return dataset
+    def __init__(self, json_path, images_dir):
+
+        with open(json_path, "r", encoding="utf-8") as f:
+            self.records = json.load(f)
+
+        self.images_dir = Path(images_dir)
+
+    def __len__(self):
+        return len(self.records)
+
+    def __getitem__(self, idx):
+
+        record = self.records[idx]
+
+        image = Image.open(
+            self.images_dir / record["image"]
+        ).convert("RGB")
+
+        return {
+            "image": image,
+            "task": record["task"],
+            "operation": record["operation"],
+            "bbox": record["bbox"]
+        }
