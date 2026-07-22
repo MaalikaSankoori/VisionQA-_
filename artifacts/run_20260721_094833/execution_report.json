@@ -1,0 +1,27 @@
+{
+    "test_name": "Verify restaurant search results for non-existent entry in Hyderabad",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "click",
+            "target": "Location header or set location button",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "target_semantic_mismatch",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260721_094833\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260721_094833\\screenshots\\01_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "chrome-error://chromewebdata/",
+    "final_screenshot": "artifacts\\run_20260721_094833\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260721_094833",
+    "video": "artifacts\\run_20260721_094833\\video\\page@b56dab1bcb7edd4b2e77d49d54c30303.webm",
+    "execution_report": "artifacts\\run_20260721_094833\\execution_report.json",
+    "bug_report": "artifacts\\run_20260721_094833\\bug_report.pdf"
+}

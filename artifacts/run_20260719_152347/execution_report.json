@@ -1,0 +1,27 @@
+{
+    "test_name": "Search for OpenAI on DuckDuckGo",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "failed",
+            "normal_failure_reason": "Locator.fill: Error: Element is not an <input>, <textarea>, <select> or [contenteditable] and does not have a role allowing [aria-readonly]\nCall log:\n  - waiting for get_by_label(\"search\").first\n    - locator resolved to <form action=\"/\" method=\"GET\" role=\"search\" id=\"searchbox_homepage\" data-testid=\"searchbox-form\" class=\"ai-searchbox_form__yKd_v\" aria-label=\"Search the web with DuckDuckGo\">…</form>\n    - fill(\"OpenAI\")\n  - attempting fill action\n    - waiting for element to be visible, enabled and editable\n",
+            "reason": "uground_failed",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260719_152347\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260719_152347\\screenshots\\01_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://duckduckgo.com/",
+    "final_screenshot": "artifacts\\run_20260719_152347\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260719_152347",
+    "video": "artifacts\\run_20260719_152347\\video\\page@91f73e062b37cb0bb27b5c1ededa2306.webm",
+    "execution_report": "artifacts\\run_20260719_152347\\execution_report.json",
+    "bug_report": "artifacts\\run_20260719_152347\\bug_report.pdf"
+}

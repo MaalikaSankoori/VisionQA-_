@@ -1,0 +1,83 @@
+{
+    "test_name": "Search and play Shape of You",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "click",
+            "target": "Search menu item",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "page_content_changed",
+                    "editable_control_focused",
+                    "editable_control_available"
+                ],
+                "reason": "The click activated navigation/search UI and an editable control is now focused or available."
+            },
+            "uground_coordinates": [
+                368.64,
+                32.4
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260720_155550\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_155550\\screenshots\\01_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": true,
+                "selector_type": "css",
+                "selector": "[data-testid=\"search-input\"]",
+                "role": null,
+                "name": null,
+                "strategy": "repaired-data-testid",
+                "previous_selector": null,
+                "element_data": {
+                    "tag": "input",
+                    "id": "",
+                    "name": "",
+                    "dataTestId": "search-input",
+                    "dataTest": "",
+                    "ariaLabel": "What do you want to play?",
+                    "placeholder": "What do you want to play?",
+                    "role": "combobox",
+                    "type": "search",
+                    "text": ""
+                }
+            }
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "press",
+            "target": "Search input field",
+            "status": "failed",
+            "normal_failure_reason": "press_no_effect",
+            "reason": "healing_press_no_effect",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260720_155550\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_155550\\screenshots\\03_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://open.spotify.com/search/Shape%20of%20You",
+    "final_screenshot": "artifacts\\run_20260720_155550\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260720_155550",
+    "video": "artifacts\\run_20260720_155550\\video\\page@8f01b7ae8c974745eaec9e13aa1ab982.webm",
+    "execution_report": "artifacts\\run_20260720_155550\\execution_report.json",
+    "bug_report": "artifacts\\run_20260720_155550\\bug_report.pdf"
+}

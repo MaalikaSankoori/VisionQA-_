@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        VisionQA Product Search Demo - Version 2
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         NEW VERSION 2 NAVIGATION
+    ====================================================== -->
+
+    <header class="top-header">
+
+        <div class="brand-section">
+
+            <div class="brand-icon">
+                S
+            </div>
+
+            <div class="brand-name">
+                ShopSphere
+            </div>
+
+        </div>
+
+
+        <nav class="navigation">
+
+            <a href="#">
+                Discover
+            </a>
+
+            <a href="#">
+                Collections
+            </a>
+
+            <a href="#">
+                Offers
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+
+    <main class="page-container">
+
+
+        <!-- =================================================
+             HERO SECTION
+        ================================================== -->
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="version-badge">
+                    UPDATED SHOPPING EXPERIENCE
+                </span>
+
+
+                <h1>
+                    What are you looking for today?
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Explore our latest collection of
+                    popular technology products.
+
+                </p>
+
+            </div>
+
+
+            <!-- =============================================
+                 CHANGED SEARCH UI
+
+                 Version 1:
+                 id="product-search"
+                 name="product-search"
+                 placeholder="Search for a product"
+
+                 Version 2:
+                 Different DOM structure and attributes.
+            ============================================== -->
+
+            <div class="new-search-panel">
+
+                <div class="search-heading">
+
+                    <span class="search-icon">
+                        &#128269;
+                    </span>
+
+                    <span>
+                        Search Products
+                    </span>
+
+                </div>
+
+
+                <div class="updated-search-wrapper">
+
+
+                    <!--
+                        Intentionally changed attributes.
+
+                        No old:
+                        id="product-search"
+                        name="product-search"
+                    -->
+
+                    <input
+                        type="text"
+                        class="catalog-query-control"
+                        data-ui-version="2"
+                        autocomplete="off"
+                        aria-label="Search the product catalogue"
+                        placeholder="Type product name here..."
+                    >
+
+
+                    <!--
+                        Button structure also changed.
+                    -->
+
+                    <div
+                        class="catalog-search-action"
+                        role="button"
+                        tabindex="0"
+                        aria-label="Find matching products"
+                    >
+
+                        <span>
+                            Search Products
+                        </span>
+
+                        <span class="arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             RESULTS
+        ================================================== -->
+
+        <section
+            class="catalog-output-area is-hidden"
+            data-results-container="products"
+        >
+
+            <div class="results-header">
+
+                <p class="results-label">
+                    PRODUCT CATALOGUE
+                </p>
+
+                <h2>
+                    Search Results
+                </h2>
+
+            </div>
+
+
+            <div
+                class="catalog-items-grid"
+                data-product-output="true"
+            >
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="page-footer">
+
+        ShopSphere
+
+        <span>
+            •
+        </span>
+
+        VisionQA Self-Healing UI Demo
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

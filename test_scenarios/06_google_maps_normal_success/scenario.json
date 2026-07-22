@@ -1,0 +1,10 @@
+{
+    "scenario_id": "06_google_maps_normal_success",
+    "scenario_name": "Public Website Normal Successful Execution - Google Maps",
+    "url": "https://www.google.com/maps",
+    "testing_prompt": "Search for BVRIT, Narsapur, Telangana. Verify that the map displays BVRIT Narsapur and that information related to BVRIT is visible.",
+    "expected_behavior": "The framework should locate the Google Maps search field, search for BVRIT Narsapur, and verify that the correct location information is displayed.",
+    "actual_status": "PASSED",
+    "self_healing_used": false,
+    "final_validation": "Google Maps successfully displayed the BVRIT location and related information."
+}

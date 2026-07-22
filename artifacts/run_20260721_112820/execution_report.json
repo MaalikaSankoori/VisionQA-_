@@ -1,0 +1,103 @@
+{
+    "test_name": "Search and play Python tutorial video",
+    "execution_status": "completed",
+    "test_status": "FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "press",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "url_changed",
+                    "title_changed",
+                    "page_content_changed"
+                ],
+                "reason": "The press action produced a navigation or page-state transition."
+            },
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "First organic video thumbnail in search results",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "page_content_changed",
+                    "editable_control_available"
+                ],
+                "reason": "The click activated navigation/search UI and an editable control is now focused or available."
+            },
+            "uground_coordinates": [
+                343.04,
+                243.00000000000003
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260721_112820\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260721_112820\\screenshots\\03_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": false,
+                "reason": "target_semantic_mismatch",
+                "element_data": {
+                    "tag": "a",
+                    "id": "",
+                    "name": "",
+                    "dataTestId": "",
+                    "dataTest": "",
+                    "ariaLabel": "Visit site",
+                    "placeholder": "",
+                    "role": "link",
+                    "type": "",
+                    "text": "Visit site"
+                },
+                "target_validation": {
+                    "passed": false,
+                    "confidence": 0.95,
+                    "reason": "The grounded DOM element has semantics that conflict with the requested target.",
+                    "target": "First organic video thumbnail in search results",
+                    "element_summary": "visit site visit site link a",
+                    "overlap": []
+                }
+            }
+        }
+    ],
+    "validation": {
+        "status": "failed",
+        "passed": false,
+        "confidence": 1.0,
+        "reason": "The test failed to navigate to a video watch page; instead, the application is currently on the YouTube search results page for 'Python tutorial for beginners'.",
+        "evidence": [
+            "FINAL PAGE URL: https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+            "VISIBLE PAGE CONTENT contains a list of search results with 'Filters' and 'Sponsored' content, characteristic of a search results page rather than an active video player."
+        ],
+        "expected_result": "A video watch page is loaded and displayed successfully.",
+        "page_url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+        "page_title": "Python tutorial for beginners - YouTube"
+    },
+    "final_url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+    "final_screenshot": "artifacts\\run_20260721_112820\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260721_112820",
+    "video": "artifacts\\run_20260721_112820\\video\\page@1590060956dc1d4edd0c561e080915e8.webm",
+    "execution_report": "artifacts\\run_20260721_112820\\execution_report.json",
+    "bug_report": "artifacts\\run_20260721_112820\\bug_report.pdf"
+}

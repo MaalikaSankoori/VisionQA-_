@@ -1,0 +1,54 @@
+{
+    "test_name": "User Login and Product Page Verification",
+    "execution_status": "completed",
+    "test_status": "PASSED",
+    "self_healing_used": false,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Username input field",
+            "status": "passed",
+            "locator_strategy": "cleaned-placeholder",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Password input field",
+            "status": "passed",
+            "locator_strategy": "cleaned-placeholder",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "Login button",
+            "status": "passed",
+            "locator_strategy": "cleaned-button-role",
+            "verification": "url_changed",
+            "self_healing_attempted": false
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The URL matches the expected inventory page, the title is correct, and the page content confirms that the user is logged in and the product inventory is visible.",
+        "evidence": [
+            "URL: https://www.saucedemo.com/inventory.html",
+            "Visible 'Products' header",
+            "Visible list of products (e.g., Sauce Labs Backpack, Sauce Labs Bike Light)"
+        ],
+        "expected_result": "The user is logged in, and the Products page is displayed with a header or products inventory visible.",
+        "page_url": "https://www.saucedemo.com/inventory.html",
+        "page_title": "Swag Labs"
+    },
+    "final_url": "https://www.saucedemo.com/inventory.html",
+    "final_screenshot": "artifacts\\run_20260718_212452\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260718_212452",
+    "video": "artifacts\\run_20260718_212452\\video\\page@9fbe4e7de0f56f9fa7f38d4dcaad35c6.webm",
+    "execution_report": "artifacts\\run_20260718_212452\\execution_report.json"
+}

@@ -1,0 +1,54 @@
+{
+    "test_name": "Search and verify YouTube video playback",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input bar",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "press",
+            "target": "Search input bar",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "url_changed",
+                    "title_changed",
+                    "page_content_changed"
+                ],
+                "reason": "The click produced a strong navigation or page-state signal."
+            },
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "First video thumbnail in search results",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "uground_failed",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260720_141328\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_141328\\screenshots\\03_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://www.youtube.com/results?search_query=Python+tutorial+for+beginners",
+    "final_screenshot": "artifacts\\run_20260720_141328\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260720_141328",
+    "video": "artifacts\\run_20260720_141328\\video\\page@f0941abb7e737c81b64a9d7ec473d8f6.webm",
+    "execution_report": "artifacts\\run_20260720_141328\\execution_report.json",
+    "bug_report": "artifacts\\run_20260720_141328\\bug_report.pdf"
+}

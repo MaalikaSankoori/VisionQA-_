@@ -1,0 +1,69 @@
+{
+    "test_name": "Login and Verify Success Message",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Username input field",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": null,
+            "uground_coordinates": [
+                640.0,
+                118.80000000000001
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\01_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": false,
+                "error": "repair_locator_from_coordinates() got an unexpected keyword argument 'action'"
+            }
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Password input field",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": null,
+            "uground_coordinates": [
+                640.0,
+                43.2
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\02_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\02_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": false,
+                "error": "repair_locator_from_coordinates() got an unexpected keyword argument 'action'"
+            }
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "Login button",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "healing_click_no_effect",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_122522\\screenshots\\03_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "http://localhost:5500/",
+    "final_screenshot": "artifacts\\run_20260720_122522\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260720_122522",
+    "video": "artifacts\\run_20260720_122522\\video\\page@99237d3b42334835d38aa1b2b9481e5f.webm",
+    "execution_report": "artifacts\\run_20260720_122522\\execution_report.json",
+    "bug_report": "artifacts\\run_20260720_122522\\bug_report.pdf"
+}

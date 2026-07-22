@@ -1,0 +1,45 @@
+{
+    "test_name": "Search for BVRIT Narsapur on Google Maps",
+    "execution_status": "completed",
+    "test_status": "PASSED",
+    "self_healing_used": false,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "label",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "press",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "label",
+            "verification": null,
+            "self_healing_attempted": false
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The page title and visible content confirm that the Google Maps interface has successfully loaded the business profile for 'BVRIT', including its address, contact details, and reviews, which indicates the map is centered on or focused on this location.",
+        "evidence": [
+            "Final Page Title: 'BVRIT - Google Maps'",
+            "Visible content displays BVRIT's details including 'Vishnupur, Narsapur, Tuljaraopet, Telangana 502313', contact number, and website.",
+            "Visible sidebar contains the full information panel for BVRIT, including ratings, reviews, and infrastructure details."
+        ],
+        "expected_result": "The map centers on BVRIT Narsapur and an information panel containing details about BVRIT is visible on the screen.",
+        "page_url": "https://www.google.com/maps/@17.3768704,78.4039936,11z?entry=ttu&g_ep=EgoyMDI2MDcxNS4wIKXMDSoASAFQAw%3D%3D",
+        "page_title": "BVRIT - Google Maps"
+    },
+    "final_url": "https://www.google.com/maps/place/BVRIT/@17.7252584,78.2545762,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcc0af1ba39c677:0xc4ae2d2cf9b35b63!8m2!3d17.7252584!4d78.2571511!16s%2Fm%2F02zbdqn?entry=ttu&g_ep=EgoyMDI2MDcxNS4wIKXMDSoASAFQAw%3D%3D",
+    "final_screenshot": "artifacts\\run_20260719_191828\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260719_191828",
+    "video": "artifacts\\run_20260719_191828\\video\\page@56c972e2e0fa69d21bf63833eb48c382.webm",
+    "execution_report": "artifacts\\run_20260719_191828\\execution_report.json"
+}

@@ -1,0 +1,27 @@
+{
+    "test_name": "Add Chicken Biryani to cart from first restaurant",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field for restaurants or dishes",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "uground_failed",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260721_102529\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260721_102529\\screenshots\\01_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://www.zomato.com/",
+    "final_screenshot": "artifacts\\run_20260721_102529\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260721_102529",
+    "video": "artifacts\\run_20260721_102529\\video\\page@e4b9a974e66b05efa5c183f0ef6ffc2b.webm",
+    "execution_report": "artifacts\\run_20260721_102529\\execution_report.json",
+    "bug_report": "artifacts\\run_20260721_102529\\bug_report.pdf"
+}

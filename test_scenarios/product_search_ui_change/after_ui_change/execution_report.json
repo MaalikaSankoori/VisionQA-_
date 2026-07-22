@@ -1,0 +1,111 @@
+{
+    "test_name": "Search for Wireless Headphones and verify results",
+    "execution_status": "completed",
+    "test_status": "PASSED_AFTER_SELF_HEALING",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search Products field",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": null,
+            "uground_coordinates": [
+                925.4399999999999,
+                261.0
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260722_181737\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260722_181737\\screenshots\\01_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": true,
+                "selector_type": "css",
+                "selector": "[aria-label=\"Search the product catalogue\"]",
+                "role": null,
+                "name": null,
+                "strategy": "repaired-aria-label",
+                "previous_selector": null,
+                "element_data": {
+                    "tag": "input",
+                    "id": "",
+                    "name": "",
+                    "dataTestId": "",
+                    "dataTest": "",
+                    "ariaLabel": "Search the product catalogue",
+                    "placeholder": "Type product name here...",
+                    "role": "textbox",
+                    "type": "text",
+                    "text": ""
+                }
+            }
+        },
+        {
+            "step": 2,
+            "action": "click",
+            "target": "Search Products button",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "page_content_changed",
+                    "editable_control_available"
+                ],
+                "reason": "The click activated navigation/search UI and an editable control is now focused or available."
+            },
+            "uground_coordinates": [
+                924.16,
+                330.3
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260722_181737\\screenshots\\02_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260722_181737\\screenshots\\02_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": true,
+                "selector_type": "css",
+                "selector": "[aria-label=\"Find matching products\"]",
+                "role": null,
+                "name": null,
+                "strategy": "repaired-aria-label",
+                "previous_selector": "#search-btn",
+                "element_data": {
+                    "tag": "div",
+                    "id": "",
+                    "name": "",
+                    "dataTestId": "",
+                    "dataTest": "",
+                    "ariaLabel": "Find matching products",
+                    "placeholder": "",
+                    "role": "button",
+                    "type": "",
+                    "text": "Search Products\n→"
+                }
+            }
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The page content explicitly displays 'Wireless Headphones' and 'Wireless Headphones Pro' under the 'Search Results' section.",
+        "evidence": [
+            "Visible page content contains 'Search Results'",
+            "Visible page content lists 'Wireless Headphones'",
+            "Visible page content lists 'Wireless Headphones Pro'"
+        ],
+        "expected_result": "The search results page displays products labeled as Wireless Headphones.",
+        "page_url": "http://localhost:5501/demo_product_search/",
+        "page_title": "VisionQA Product Search Demo - Version 2"
+    },
+    "final_url": "http://localhost:5501/demo_product_search/",
+    "final_screenshot": "artifacts\\run_20260722_181737\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260722_181737",
+    "video": "artifacts\\run_20260722_181737\\video\\page@cb014f1ba65ff8566690b3f80cc2bb2d.webm",
+    "execution_report": "artifacts\\run_20260722_181737\\execution_report.json"
+}

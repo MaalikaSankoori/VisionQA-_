@@ -1,0 +1,27 @@
+{
+    "test_name": "Order Margherita Pizza from Dragon Pizza House 12345",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Location search input field",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "uground_failed",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260721_102237\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260721_102237\\screenshots\\01_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "chrome-error://chromewebdata/",
+    "final_screenshot": "artifacts\\run_20260721_102237\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260721_102237",
+    "video": "artifacts\\run_20260721_102237\\video\\page@aae518f288d8ae39b3754815bc66fc18.webm",
+    "execution_report": "artifacts\\run_20260721_102237\\execution_report.json",
+    "bug_report": "artifacts\\run_20260721_102237\\bug_report.pdf"
+}

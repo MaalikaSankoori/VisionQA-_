@@ -1,0 +1,94 @@
+{
+    "test_name": "Search and add decoration kit to cart",
+    "execution_status": "completed",
+    "test_status": "PASSED_AFTER_SELF_HEALING",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "click",
+            "target": "Search input bar",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": "url_changed",
+            "uground_coordinates": [
+                742.4,
+                44.1
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\01_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\01_after_self_healing_passed.png"
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Search input bar",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": null,
+            "uground_coordinates": [
+                762.88,
+                44.1
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\02_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\02_after_self_healing_passed.png"
+        },
+        {
+            "step": 3,
+            "action": "press",
+            "target": "Search input bar",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": null,
+            "uground_coordinates": [
+                762.88,
+                43.2
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\03_after_self_healing_passed.png"
+        },
+        {
+            "step": 4,
+            "action": "click",
+            "target": "Add button on the first decoration kit search result",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": "page_content_changed",
+            "uground_coordinates": [
+                185.6,
+                324.0
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\04_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260719_174514\\screenshots\\04_after_self_healing_passed.png"
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The cart indicator explicitly confirms that an item has been added.",
+        "evidence": [
+            "Cart icon shows '1'",
+            "Text explicitly states 'You have 1 item in your cart.'"
+        ],
+        "expected_result": "The first decoration kit item is successfully added to the shopping cart, indicated by the item appearing in the cart or an 'Added' status on the product card.",
+        "page_url": "https://www.zepto.com/search?query=decoration+kit",
+        "page_title": "Zepto | Everything delivered in minutes*"
+    },
+    "final_url": "https://www.zepto.com/search?query=decoration+kit",
+    "final_screenshot": "artifacts\\run_20260719_174514\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260719_174514",
+    "video": "artifacts\\run_20260719_174514\\video\\page@f9c6f5196170f5702071a6cb222b4dfb.webm",
+    "execution_report": "artifacts\\run_20260719_174514\\execution_report.json"
+}

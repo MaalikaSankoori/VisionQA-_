@@ -1,0 +1,53 @@
+{
+    "test_name": "User Login and Validation",
+    "execution_status": "completed",
+    "test_status": "PASSED",
+    "self_healing_used": false,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Username input field",
+            "status": "passed",
+            "locator_strategy": "cleaned-placeholder",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Password input field",
+            "status": "passed",
+            "locator_strategy": "cleaned-placeholder",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "Login button",
+            "status": "passed",
+            "locator_strategy": "cleaned-button-role",
+            "verification": "url_changed",
+            "self_healing_attempted": false
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The user is logged in as indicated by the 'inventory.html' URL and the 'Products' header is present in the visible page content.",
+        "evidence": [
+            "Final URL is https://www.saucedemo.com/inventory.html",
+            "The string 'Products' is present in the visible page content"
+        ],
+        "expected_result": "The user is successfully logged in and the 'Products' header is visible on the page.",
+        "page_url": "https://www.saucedemo.com/inventory.html",
+        "page_title": "Swag Labs"
+    },
+    "final_url": "https://www.saucedemo.com/inventory.html",
+    "final_screenshot": "artifacts\\run_20260718_213337\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260718_213337",
+    "video": "artifacts\\run_20260718_213337\\video\\page@ec37cd2a2f96b65346765930fa46d6d9.webm",
+    "execution_report": "artifacts\\run_20260718_213337\\execution_report.json"
+}

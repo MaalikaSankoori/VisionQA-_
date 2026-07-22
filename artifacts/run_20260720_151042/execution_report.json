@@ -1,0 +1,36 @@
+{
+    "test_name": "Search and play Python tutorial video",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "press",
+            "target": "Search input field",
+            "status": "failed",
+            "normal_failure_reason": "press_no_effect",
+            "reason": "healing_press_no_effect",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260720_151042\\screenshots\\02_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_151042\\screenshots\\02_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://www.youtube.com/",
+    "final_screenshot": "artifacts\\run_20260720_151042\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260720_151042",
+    "video": "artifacts\\run_20260720_151042\\video\\page@c492d60c210406adf8f6cf3763b6c4bd.webm",
+    "execution_report": "artifacts\\run_20260720_151042\\execution_report.json",
+    "bug_report": "artifacts\\run_20260720_151042\\bug_report.pdf"
+}

@@ -1,0 +1,64 @@
+{
+    "test_name": "Login and Verify Success Message",
+    "execution_status": "completed",
+    "test_status": "PASSED_AFTER_SELF_HEALING",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Username input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "fill",
+            "target": "Password input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "Login button",
+            "status": "passed_after_self_healing",
+            "locator_strategy": "UGround-coordinate",
+            "normal_failure_reason": "target_not_found",
+            "self_healing_attempted": true,
+            "self_healing_successful": true,
+            "verification": "page_content_changed",
+            "uground_coordinates": [
+                938.24,
+                598.5
+            ],
+            "before_self_healing_screenshot": "artifacts\\run_20260720_122907\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260720_122907\\screenshots\\03_after_self_healing_passed.png",
+            "persistent_locator_repair": {
+                "success": false,
+                "error": "repair_locator_from_coordinates() got an unexpected keyword argument 'action'"
+            }
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The expected success message is explicitly present in the visible page content.",
+        "evidence": [
+            "Login successful! Welcome to VisionQA."
+        ],
+        "expected_result": "The message 'Login successful! Welcome to VisionQA.' is displayed on the screen.",
+        "page_url": "http://localhost:5500/",
+        "page_title": "VisionQA Login Demo - Version 2"
+    },
+    "final_url": "http://localhost:5500/",
+    "final_screenshot": "artifacts\\run_20260720_122907\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260720_122907",
+    "video": "artifacts\\run_20260720_122907\\video\\page@c91687c26a1e5df7a8bf725117edacf9.webm",
+    "execution_report": "artifacts\\run_20260720_122907\\execution_report.json"
+}

@@ -1,0 +1,54 @@
+{
+    "test_name": "Search, Add to Bag and Proceed to Checkout",
+    "execution_status": "failed",
+    "test_status": "EXECUTION_FAILED",
+    "self_healing_used": true,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "press",
+            "target": "Search input field",
+            "status": "passed",
+            "locator_strategy": "saved-locator",
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "url_changed",
+                    "title_changed",
+                    "page_content_changed"
+                ],
+                "reason": "The press action produced a navigation or page-state transition."
+            },
+            "self_healing_attempted": false
+        },
+        {
+            "step": 3,
+            "action": "click",
+            "target": "First product result image",
+            "status": "failed",
+            "normal_failure_reason": "target_not_found",
+            "reason": "healing_click_no_effect",
+            "self_healing_attempted": true,
+            "self_healing_successful": false,
+            "before_self_healing_screenshot": "artifacts\\run_20260721_113947\\screenshots\\03_before_self_healing.png",
+            "after_self_healing_screenshot": "artifacts\\run_20260721_113947\\screenshots\\03_after_self_healing_failed.png"
+        }
+    ],
+    "validation": null,
+    "final_url": "https://www.myntra.com/men-black-t-shirt?rawQuery=men%20black%20t-shirt",
+    "final_screenshot": "artifacts\\run_20260721_113947\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260721_113947",
+    "video": "artifacts\\run_20260721_113947\\video\\page@6cdbe819c9032e5a216e60f239321b1a.webm",
+    "execution_report": "artifacts\\run_20260721_113947\\execution_report.json",
+    "bug_report": "artifacts\\run_20260721_113947\\bug_report.pdf"
+}
