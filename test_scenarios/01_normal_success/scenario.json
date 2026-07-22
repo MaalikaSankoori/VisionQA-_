@@ -1,0 +1,9 @@
+{
+    "scenario_id": "01_normal_success",
+    "scenario_name": "Normal Successful Execution",
+    "url": "https://www.saucedemo.com/",
+    "testing_prompt": "Login using username standard_user and password secret_sauce. Verify that the login is successful and the Products page is displayed.",
+    "expected_behavior": "The autonomous planner generates and executes the test successfully without requiring self-healing.",
+    "expected_status": "PASSED",
+    "self_healing_expected": false
+}

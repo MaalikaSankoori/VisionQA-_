@@ -1,0 +1,53 @@
+{
+    "test_name": "Search for Wireless Headphones",
+    "execution_status": "completed",
+    "test_status": "PASSED",
+    "self_healing_used": false,
+    "steps": [
+        {
+            "step": 1,
+            "action": "fill",
+            "target": "Search Products input field",
+            "status": "passed",
+            "locator_strategy": "label",
+            "verification": null,
+            "self_healing_attempted": false
+        },
+        {
+            "step": 2,
+            "action": "click",
+            "target": "Search Products button",
+            "status": "passed",
+            "locator_strategy": "button-role",
+            "verification": {
+                "passed": true,
+                "strength": "strong",
+                "signals": [
+                    "page_content_changed",
+                    "editable_control_available"
+                ],
+                "reason": "The click activated navigation/search UI and an editable control is now focused or available."
+            },
+            "self_healing_attempted": false
+        }
+    ],
+    "validation": {
+        "status": "passed",
+        "passed": true,
+        "confidence": 1.0,
+        "reason": "The page content explicitly displays 'Wireless Headphones' and 'Wireless Headphones Pro' under the 'Search Results' section, confirming the products are present.",
+        "evidence": [
+            "Visible text: 'Search Results'",
+            "Visible text: 'Wireless Headphones'",
+            "Visible text: 'Wireless Headphones Pro'"
+        ],
+        "expected_result": "The search results page displays a list of products containing the text 'Wireless Headphones'.",
+        "page_url": "http://localhost:5501/demo_product_search/",
+        "page_title": "VisionQA Product Search Demo - Version 1"
+    },
+    "final_url": "http://localhost:5501/demo_product_search/",
+    "final_screenshot": "artifacts\\run_20260722_172323\\screenshots\\final.png",
+    "run_directory": "artifacts\\run_20260722_172323",
+    "video": "artifacts\\run_20260722_172323\\video\\page@b453ec86011f64c1933381bcce15c45c.webm",
+    "execution_report": "artifacts\\run_20260722_172323\\execution_report.json"
+}

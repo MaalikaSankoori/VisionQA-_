@@ -3,14 +3,28 @@ from typing import TypedDict
 from langgraph.graph import StateGraph, END
 
 from planner.llm_planner import generate_plan
-from automation.test_runner import run_test_plan
-from reporting.failure_analyzer import analyze_failure
-from reporting.bug_report_generator import generate_bug_report
+
+from automation.script_generator import (
+    generate_playwright_script
+)
+
+from automation.test_runner import (
+    run_test_plan
+)
+
+from reporting.failure_analyzer import (
+    analyze_failure
+)
+
+from reporting.bug_report_generator import (
+    generate_bug_report
+)
 
 
 class VisionQAState(TypedDict):
     task: str
     plan: dict
+    generated_script: str
     validation_result: dict
     analysis: dict
     report: str
@@ -33,18 +47,45 @@ def planner_node(state: VisionQAState):
 
 
 # -------------------------
-# Execution Node
+# Script Generator Node
 # -------------------------
 
-def execution_node(state: VisionQAState):
+def script_generator_node(
+    state: VisionQAState
+):
 
-    validation_result = run_test_plan(
-        state["plan"]
+    script_path = (
+        generate_playwright_script(
+            state["task"],
+            state["plan"]["plan"]
+        )
     )
 
     return {
         **state,
-        "validation_result": validation_result
+        "generated_script":
+        script_path
+    }
+
+
+# -------------------------
+# Execution Node
+# -------------------------
+
+def execution_node(
+    state: VisionQAState
+):
+
+    validation_result = (
+        run_test_plan(
+            state["plan"]
+        )
+    )
+
+    return {
+        **state,
+        "validation_result":
+        validation_result
     }
 
 
@@ -52,7 +93,9 @@ def execution_node(state: VisionQAState):
 # Analyzer Node
 # -------------------------
 
-def analyzer_node(state: VisionQAState):
+def analyzer_node(
+    state: VisionQAState
+):
 
     analysis = analyze_failure(
         state["validation_result"]
@@ -60,7 +103,8 @@ def analyzer_node(state: VisionQAState):
 
     return {
         **state,
-        "analysis": analysis
+        "analysis":
+        analysis
     }
 
 
@@ -68,7 +112,9 @@ def analyzer_node(state: VisionQAState):
 # Report Node
 # -------------------------
 
-def report_node(state: VisionQAState):
+def report_node(
+    state: VisionQAState
+):
 
     report = generate_bug_report(
         state["task"],
@@ -77,7 +123,8 @@ def report_node(state: VisionQAState):
 
     return {
         **state,
-        "report": report
+        "report":
+        report
     }
 
 
@@ -85,11 +132,18 @@ def report_node(state: VisionQAState):
 # Build Graph
 # -------------------------
 
-graph = StateGraph(VisionQAState)
+graph = StateGraph(
+    VisionQAState
+)
 
 graph.add_node(
     "planner",
     planner_node
+)
+
+graph.add_node(
+    "script_generator",
+    script_generator_node
 )
 
 graph.add_node(
@@ -113,6 +167,11 @@ graph.set_entry_point(
 
 graph.add_edge(
     "planner",
+    "script_generator"
+)
+
+graph.add_edge(
+    "script_generator",
     "executor"
 )
 

@@ -1,12 +1,16 @@
-import json
-
 from playwright.sync_api import sync_playwright
 
 from automation.action_executor import execute_action
-from validation.validator import validate_login
+from validation.validator import validate_result
 
 
-def run_test_plan(plan):
+def run_test_plan(task_data):
+
+    plan = task_data["plan"]
+
+    validation_rule = (
+        task_data["validation_rule"]
+    )
 
     with sync_playwright() as p:
 
@@ -32,7 +36,10 @@ def run_test_plan(plan):
             )
 
         validation_result = (
-            validate_login(page)
+            validate_result(
+                page,
+                validation_rule
+            )
         )
 
         browser.close()

@@ -1,12 +1,26 @@
-LOGIN_RULES = {
+VALIDATION_RULES = {
 
-    "expected_url_contains":
-    "logged-in-successfully",
+    "login": {
 
-    "required_elements": [
+        "expected_url_contains":
+        "logged-in-successfully",
 
-        ".post-title",
+        "required_elements": [
 
-        ".wp-block-button"
-    ]
+            ".post-title",
+
+            ".wp-block-button"
+        ]
+    },
+
+    "search": {
+
+        "expected_url_contains":
+        "search",
+
+        "required_elements": [
+
+            "#search"
+        ]
+    }
 }

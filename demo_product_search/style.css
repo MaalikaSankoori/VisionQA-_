@@ -1,0 +1,737 @@
+/* =========================================================
+   GLOBAL
+========================================================= */
+
+* {
+
+    margin:
+        0;
+
+    padding:
+        0;
+
+    box-sizing:
+        border-box;
+
+}
+
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background:
+        #f8fafc;
+
+    color:
+        #172033;
+
+    min-height:
+        100vh;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+}
+
+
+/* =========================================================
+   NEW NAVIGATION
+========================================================= */
+
+.top-header {
+
+    width:
+        100%;
+
+    min-height:
+        76px;
+
+    padding:
+        16px 7%;
+
+    background:
+        #ffffff;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    border-bottom:
+        1px solid #e7ebf2;
+
+}
+
+
+.brand-section {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        12px;
+
+}
+
+
+.brand-icon {
+
+    width:
+        42px;
+
+    height:
+        42px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    border-radius:
+        12px;
+
+    background:
+        #172033;
+
+    color:
+        white;
+
+    font-size:
+        20px;
+
+    font-weight:
+        bold;
+
+}
+
+
+.brand-name {
+
+    font-size:
+        23px;
+
+    font-weight:
+        bold;
+
+}
+
+
+.navigation {
+
+    display:
+        flex;
+
+    gap:
+        32px;
+
+}
+
+
+.navigation a {
+
+    color:
+        #5f6878;
+
+    text-decoration:
+        none;
+
+    font-size:
+        15px;
+
+}
+
+
+.navigation a:hover {
+
+    color:
+        #172033;
+
+}
+
+
+/* =========================================================
+   PAGE
+========================================================= */
+
+.page-container {
+
+    width:
+        100%;
+
+    max-width:
+        1180px;
+
+    margin:
+        0 auto;
+
+    padding:
+        80px 32px;
+
+    flex:
+        1;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero-section {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap:
+        70px;
+
+    align-items:
+        center;
+
+}
+
+
+.version-badge {
+
+    display:
+        inline-block;
+
+    padding:
+        8px 14px;
+
+    margin-bottom:
+        22px;
+
+    border-radius:
+        30px;
+
+    background:
+        #eef2ff;
+
+    font-size:
+        12px;
+
+    font-weight:
+        bold;
+
+    letter-spacing:
+        1px;
+
+}
+
+
+.hero-content h1 {
+
+    max-width:
+        520px;
+
+    font-size:
+        50px;
+
+    line-height:
+        1.12;
+
+    margin-bottom:
+        20px;
+
+}
+
+
+.hero-description {
+
+    max-width:
+        500px;
+
+    color:
+        #697386;
+
+    font-size:
+        18px;
+
+    line-height:
+        1.6;
+
+}
+
+
+/* =========================================================
+   NEW SEARCH PANEL
+========================================================= */
+
+.new-search-panel {
+
+    background:
+        white;
+
+    padding:
+        32px;
+
+    border:
+        1px solid #e4e8ef;
+
+    border-radius:
+        22px;
+
+    box-shadow:
+        0 20px 50px
+        rgba(
+            23,
+            32,
+            51,
+            0.09
+        );
+
+}
+
+
+.search-heading {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    margin-bottom:
+        18px;
+
+    font-size:
+        16px;
+
+    font-weight:
+        bold;
+
+}
+
+
+.search-icon {
+
+    font-size:
+        20px;
+
+}
+
+
+.updated-search-wrapper {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    gap:
+        14px;
+
+}
+
+
+.catalog-query-control {
+
+    width:
+        100%;
+
+    padding:
+        17px 18px;
+
+    border:
+        1px solid #ccd3de;
+
+    border-radius:
+        12px;
+
+    outline:
+        none;
+
+    font-size:
+        16px;
+
+}
+
+
+.catalog-query-control:focus {
+
+    border-color:
+        #172033;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(
+            23,
+            32,
+            51,
+            0.08
+        );
+
+}
+
+
+/* =========================================================
+   CUSTOM SEARCH CONTROL
+========================================================= */
+
+.catalog-search-action {
+
+    width:
+        100%;
+
+    padding:
+        17px 20px;
+
+    background:
+        #172033;
+
+    color:
+        white;
+
+    border-radius:
+        12px;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    cursor:
+        pointer;
+
+    font-size:
+        15px;
+
+    font-weight:
+        bold;
+
+    user-select:
+        none;
+
+}
+
+
+.catalog-search-action:hover {
+
+    opacity:
+        0.92;
+
+}
+
+
+.arrow {
+
+    font-size:
+        21px;
+
+}
+
+
+/* =========================================================
+   RESULTS
+========================================================= */
+
+.catalog-output-area {
+
+    margin-top:
+        80px;
+
+}
+
+
+.results-header {
+
+    margin-bottom:
+        28px;
+
+}
+
+
+.results-label {
+
+    margin-bottom:
+        8px;
+
+    font-size:
+        12px;
+
+    font-weight:
+        bold;
+
+    letter-spacing:
+        1.5px;
+
+    color:
+        #697386;
+
+}
+
+
+.results-header h2 {
+
+    font-size:
+        30px;
+
+}
+
+
+.catalog-items-grid {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                280px,
+                1fr
+            )
+        );
+
+    gap:
+        22px;
+
+}
+
+
+.new-product-card {
+
+    display:
+        flex;
+
+    gap:
+        20px;
+
+    padding:
+        26px;
+
+    background:
+        white;
+
+    border:
+        1px solid #e5e9f0;
+
+    border-radius:
+        18px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(
+            23,
+            32,
+            51,
+            0.06
+        );
+
+}
+
+
+.product-icon {
+
+    width:
+        55px;
+
+    height:
+        55px;
+
+    flex-shrink:
+        0;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    background:
+        #f1f5f9;
+
+    border-radius:
+        14px;
+
+    font-size:
+        25px;
+
+}
+
+
+.product-information {
+
+    flex:
+        1;
+
+}
+
+
+.product-information h3 {
+
+    margin-bottom:
+        9px;
+
+}
+
+
+.product-information p {
+
+    color:
+        #697386;
+
+    line-height:
+        1.5;
+
+    margin-bottom:
+        18px;
+
+}
+
+
+.product-bottom-row {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+}
+
+
+.new-price {
+
+    font-weight:
+        bold;
+
+    font-size:
+        17px;
+
+}
+
+
+.availability {
+
+    padding:
+        5px 9px;
+
+    background:
+        #ecfdf5;
+
+    border-radius:
+        20px;
+
+    font-size:
+        12px;
+
+    font-weight:
+        bold;
+
+}
+
+
+/* =========================================================
+   UTILITIES
+========================================================= */
+
+.is-hidden {
+
+    display:
+        none;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.page-footer {
+
+    padding:
+        24px;
+
+    text-align:
+        center;
+
+    color:
+        #8a94a5;
+
+    font-size:
+        14px;
+
+}
+
+
+.page-footer span {
+
+    margin:
+        0 8px;
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (
+    max-width:
+        800px
+) {
+
+    .navigation {
+
+        display:
+            none;
+
+    }
+
+
+    .hero-section {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            45px;
+
+    }
+
+
+    .hero-content h1 {
+
+        font-size:
+            38px;
+
+    }
+
+}

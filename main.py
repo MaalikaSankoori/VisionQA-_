@@ -4,7 +4,8 @@ from planner.langgraph_workflow import (
 
 result = visionqa_workflow.invoke(
     {
-        "task": "Test login functionality"
+    "task": "Test login functionality"
+
     }
 )
 

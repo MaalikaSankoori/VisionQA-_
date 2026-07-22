@@ -3,7 +3,11 @@ from automation.screenshot_manager import (
 )
 
 
-def execute_action(page, action, step_no):
+def execute_action(
+    page,
+    action,
+    step_no
+):
 
     if action["action"] == "fill":
 
@@ -16,6 +20,13 @@ def execute_action(page, action, step_no):
 
         page.click(
             action["locator"]
+        )
+
+    elif action["action"] == "press":
+
+        page.press(
+            action["locator"],
+            action["key"]
         )
 
     else:

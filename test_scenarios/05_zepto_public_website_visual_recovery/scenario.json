@@ -1,0 +1,16 @@
+{
+    "scenario_id": "05_zepto_public_website_visual_recovery",
+    "scenario_name": "Public Website Visual Recovery - Zepto",
+    "url": "https://www.zepto.com/",
+    "testing_prompt": "In the quick search, search for decoration kit and add the first item to the shopping cart.",
+    "expected_behavior": "The framework should search for the requested product and add the first result to the shopping cart.",
+    "actual_status": "PASSED_AFTER_SELF_HEALING",
+    "self_healing_used": true,
+    "recovered_steps": [
+        "Search input bar click",
+        "Search input bar fill",
+        "Search submission",
+        "Add first search result to cart"
+    ],
+    "final_validation": "The cart indicator confirmed that an item was successfully added."
+}

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>VisionQA Login Demo - Version 2</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background: #f1f5f9;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-container {
+            width: 900px;
+            min-height: 520px;
+
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+
+            background: white;
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            box-shadow:
+                0 20px 50px
+                rgba(0, 0, 0, 0.12);
+        }
+
+        /* ==================================================
+           LEFT SIDE
+           ================================================== */
+
+        .welcome-section {
+            padding: 60px;
+
+            background: #1e293b;
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .version-badge {
+            display: inline-block;
+            width: fit-content;
+
+            padding: 7px 14px;
+            margin-bottom: 25px;
+
+            border-radius: 20px;
+
+            background: rgba(255, 255, 255, 0.15);
+
+            font-size: 13px;
+        }
+
+        .welcome-section h1 {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .welcome-section p {
+            color: #cbd5e1;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* ==================================================
+           LOGIN SECTION
+           ================================================== */
+
+        .login-section {
+            padding: 55px;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-section h2 {
+            color: #0f172a;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #64748b;
+            margin-bottom: 35px;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        label {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #334155;
+            font-weight: 600;
+        }
+
+        input {
+            width: 100%;
+
+            padding: 13px 15px;
+
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+
+            font-size: 15px;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+
+        /* ==================================================
+           VERSION 2 BUTTON
+
+           Version 1 used:
+
+               id="login-btn"
+
+           Version 2 intentionally does NOT have that ID.
+
+           Therefore the stored locator:
+
+               #login-btn
+
+           will fail.
+
+           The button is also visibly redesigned and moved.
+           ================================================== */
+
+        .action-container {
+            margin-top: 15px;
+
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .account-access-control {
+            padding: 13px 24px;
+
+            border: none;
+            border-radius: 30px;
+
+            background: #2563eb;
+            color: white;
+
+            font-size: 15px;
+            font-weight: 600;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 8px 20px
+                rgba(37, 99, 235, 0.25);
+        }
+
+        .account-access-control:hover {
+            background: #1d4ed8;
+        }
+
+        /* ==================================================
+           RESULT MESSAGE
+           ================================================== */
+
+        #message {
+            display: none;
+
+            margin-top: 28px;
+            padding: 14px;
+
+            border-radius: 8px;
+
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .success {
+            display: block !important;
+
+            background: #dcfce7;
+            color: #166534;
+
+            border: 1px solid #86efac;
+        }
+
+        .error {
+            display: block !important;
+
+            background: #fee2e2;
+            color: #991b1b;
+
+            border: 1px solid #fca5a5;
+        }
+
+        /* ==================================================
+           RESPONSIVE DESIGN
+           ================================================== */
+
+        @media (max-width: 750px) {
+
+            .page-container {
+                width: 90%;
+                grid-template-columns: 1fr;
+            }
+
+            .welcome-section {
+                padding: 35px;
+            }
+
+            .login-section {
+                padding: 35px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <div class="page-container">
+
+        <!-- ================================================
+             NEW LEFT-SIDE PANEL
+             ================================================ -->
+
+        <section class="welcome-section">
+
+            <span class="version-badge">
+                VisionQA Demo • Updated UI
+            </span>
+
+            <h1>
+                Welcome Back
+            </h1>
+
+            <p>
+                The application interface has been redesigned
+                with a new layout and updated controls.
+            </p>
+
+        </section>
+
+
+        <!-- ================================================
+             LOGIN FORM
+             ================================================ -->
+
+        <section class="login-section">
+
+            <h2>
+                Account Access
+            </h2>
+
+            <p class="subtitle">
+                Enter your credentials to continue.
+            </p>
+
+
+            <div class="form-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                >
+
+            </div>
+
+
+            <!--
+                VERSION 2 UI CHANGE
+
+                Version 1:
+                    id="login-btn"
+                    text="Login"
+                    full-width position
+
+                Version 2:
+                    old ID removed
+                    text changed
+                    position changed
+                    visual design changed
+
+                The previously stored #login-btn locator
+                will therefore fail.
+            -->
+
+            <div class="action-container">
+
+                <button
+                    class="account-access-control"
+                    type="button"
+                    onclick="performAuthentication()"
+                >
+                    Login to Account →
+                </button>
+
+            </div>
+
+
+            <div id="message"></div>
+
+        </section>
+
+    </div>
+
+
+    <script>
+
+        function performAuthentication() {
+
+            const username =
+                document
+                    .getElementById("username")
+                    .value;
+
+            const password =
+                document
+                    .getElementById("password")
+                    .value;
+
+            const message =
+                document
+                    .getElementById("message");
+
+
+            if (
+                username === "student"
+                &&
+                password === "Password123"
+            ) {
+
+                message.className =
+                    "success";
+
+                message.textContent =
+                    "Login successful! Welcome to VisionQA.";
+
+            }
+
+            else {
+
+                message.className =
+                    "error";
+
+                message.textContent =
+                    "Invalid username or password.";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

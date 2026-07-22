@@ -1,0 +1,242 @@
+{
+    "localhost:5500::fill::username input field": {
+        "target": "Username input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#username"
+    },
+    "localhost:5500::fill::password input field": {
+        "target": "Password input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#password"
+    },
+    "localhost:5500::click::login button": {
+        "target": "Login button",
+        "action": "click",
+        "strategy": "repaired-role",
+        "selector_type": "role",
+        "repaired": true,
+        "previous_selector": "#login-btn",
+        "role": "button",
+        "name": "Login to Account →"
+    },
+    "www.wikipedia.org::fill::search wikipedia input field": {
+        "target": "Search Wikipedia input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#searchInput"
+    },
+    "www.wikipedia.org::press::search wikipedia input field": {
+        "target": "Search Wikipedia input field",
+        "action": "press",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#searchInput"
+    },
+    "www.wikipedia.org::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#searchInput"
+    },
+    "www.wikipedia.org::press::search input field": {
+        "target": "Search input field",
+        "action": "press",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#searchInput"
+    },
+    "duckduckgo.com::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#searchbox_homepage"
+    },
+    "www.youtube.com::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "repaired-name",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": "[aria-label=\"Search\"]",
+        "selector": "input[name=\"search_query\"]"
+    },
+    "www.youtube.com::press::search input field": {
+        "target": "Search input field",
+        "action": "press",
+        "strategy": "repaired-name",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": "[aria-label=\"Clear search query\"]",
+        "selector": "input[name=\"search_query\"]"
+    },
+    "www.google.com::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#ucc-1"
+    },
+    "www.google.com::press::search input field": {
+        "target": "Search input field",
+        "action": "press",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "[aria-label=\"Search\"]"
+    },
+    "www.youtube.com::fill::search input bar": {
+        "target": "Search input bar",
+        "action": "fill",
+        "strategy": "repaired-name",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "input[name=\"search_query\"]"
+    },
+    "www.youtube.com::press::search input bar": {
+        "target": "Search input bar",
+        "action": "press",
+        "strategy": "repaired-name",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "input[name=\"search_query\"]"
+    },
+    "www.youtube.com::click::first video thumbnail in the search results": {
+        "target": "First video thumbnail in the search results",
+        "action": "click",
+        "strategy": "repaired-aria-label",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[aria-label=\"Visit site\"]"
+    },
+    "open.spotify.com::click::search tab in sidebar": {
+        "target": "Search tab in sidebar",
+        "action": "click",
+        "strategy": "repaired-data-testid",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[data-testid=\"search-input\"]"
+    },
+    "open.spotify.com::click::search navigation link": {
+        "target": "Search navigation link",
+        "action": "click",
+        "strategy": "repaired-data-testid",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[data-testid=\"search-input\"]"
+    },
+    "open.spotify.com::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "repaired-data-testid",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": "[data-testid=\"search-icon\"]",
+        "selector": "[data-testid=\"search-input\"]"
+    },
+    "open.spotify.com::press::search input field": {
+        "target": "Search input field",
+        "action": "press",
+        "strategy": "repaired-data-testid",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": "[data-testid=\"search-input\"]",
+        "selector": "[data-testid=\"search-input\"]"
+    },
+    "open.spotify.com::click::search menu item": {
+        "target": "Search menu item",
+        "action": "click",
+        "strategy": "repaired-data-testid",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[data-testid=\"search-input\"]"
+    },
+    "www.myntra.com::fill::search input field": {
+        "target": "Search input field",
+        "action": "fill",
+        "strategy": "placeholder",
+        "selector_type": "css",
+        "selector": "[placeholder=\"Search for products, brands and more\"]"
+    },
+    "www.myntra.com::press::search input field": {
+        "target": "Search input field",
+        "action": "press",
+        "strategy": "placeholder",
+        "selector_type": "css",
+        "selector": "[placeholder=\"Search for products, brands and more\"]"
+    },
+    "www.myntra.com::fill::search input bar": {
+        "target": "Search input bar",
+        "action": "fill",
+        "strategy": "repaired-placeholder",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[placeholder=\"Search for products, brands and more\"]"
+    },
+    "www.myntra.com::press::search input bar": {
+        "target": "Search input bar",
+        "action": "press",
+        "strategy": "repaired-placeholder",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[placeholder=\"Search for products, brands and more\"]"
+    },
+    "www.myntra.com::click::first available size button": {
+        "target": "First available size button",
+        "action": "click",
+        "strategy": "repaired-role",
+        "selector_type": "role",
+        "repaired": true,
+        "previous_selector": null,
+        "role": "button",
+        "name": "M"
+    },
+    "www.myntra.com::click::go to bag icon": {
+        "target": "Go to bag icon",
+        "action": "click",
+        "strategy": "repaired-role",
+        "selector_type": "role",
+        "repaired": true,
+        "previous_selector": null,
+        "role": "link",
+        "name": "GO TO BAG"
+    },
+    "localhost:5501::fill::search products input field": {
+        "target": "Search Products input field",
+        "action": "fill",
+        "strategy": "label",
+        "selector_type": "css",
+        "selector": "#product-search"
+    },
+    "localhost:5501::click::search products button": {
+        "target": "Search Products button",
+        "action": "click",
+        "strategy": "repaired-aria-label",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": "#search-btn",
+        "selector": "[aria-label=\"Find matching products\"]"
+    },
+    "localhost:5501::fill::search products field": {
+        "target": "Search Products field",
+        "action": "fill",
+        "strategy": "repaired-aria-label",
+        "selector_type": "css",
+        "repaired": true,
+        "previous_selector": null,
+        "selector": "[aria-label=\"Search the product catalogue\"]"
+    }
+}
