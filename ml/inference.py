@@ -1,6 +1,5 @@
-def predict(image_path, instruction):
-    return {
-        "element": "Search Button",
-        "bbox": [100, 120, 200, 160],
-        "confidence": 0.95
-    }
+from models.base_model.load_model import load_model
+
+model, processor = load_model()
+
+print("Inference Model Ready")
